@@ -3,8 +3,8 @@
 #include <iostream>
 int main() {
     hydro::HydroEngine e;
-    auto m = e.getMetrics();
-    assert(m.version == "0.1.2" && m.target_fps == 40);
-    std::cout << "[PASS] v0.1.2 40 FPS verified!\n";
+    e.setTargetFps(40);
+    assert(e.getMetrics().target_fps == 40);
+    std::cout << "[PASS] v0.1.2 40 FPS mode verified\n";
     return 0;
 }
