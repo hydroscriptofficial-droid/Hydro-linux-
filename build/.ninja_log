@@ -1,0 +1,5 @@
+# ninja log v7
+3	4272	1797082757220382940	CMakeFiles/hydro_core.dir/core/src/hydro_core.cpp.o	6e18526fde15e667
+4276	4648	1797082761492382940	libhydro_core.a	a40a2b72ed6f3c46
+6	6649	1797082757224382940	CMakeFiles/test_v0_1_0.dir/tests/test_v0_1_0.cpp.o	bf8870d82646f65d
+6650	6954	1797082763868382940	test_v0_1_0	eedfee9b7905c681
