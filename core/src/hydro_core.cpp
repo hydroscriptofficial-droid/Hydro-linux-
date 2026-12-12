@@ -4,7 +4,7 @@
 namespace hydro {
 
 HydroEngine::HydroEngine()
-    : used_bytes_(88ULL * 1024ULL * 1024ULL), // ~88MB รวม Sandbox Shell & VFS
+    : used_bytes_(92ULL * 1024ULL * 1024ULL), // ~92MB รวม Classic Desktop Compositor & VFS
       target_fps_(30) {}
 
 bool HydroEngine::requestMemory(uint64_t bytes) {
@@ -31,8 +31,8 @@ SystemMetrics HydroEngine::getMetrics() const {
         used_bytes_,
         MAX_RAM_BYTES,
         target_fps_,
-        "0.2.0",
-        "Hydro Linux v0.2.0 Live Terminal & DEB Runtime"
+        "0.2.1",
+        "Hydro Linux v0.2.1 Classic Wine/Winlator Desktop UI"
     };
 }
 

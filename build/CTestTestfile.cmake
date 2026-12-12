@@ -24,3 +24,5 @@ add_test(HydroV0_1_8Test "/data/data/com.termux/files/home/Hydro-linux-/build/te
 set_tests_properties(HydroV0_1_8Test PROPERTIES  _CMAKE_TEST_BUILD_DEPENDS "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_8" _BACKTRACE_TRIPLES "/data/data/com.termux/files/home/Hydro-linux-/CMakeLists.txt;13;add_test;/data/data/com.termux/files/home/Hydro-linux-/CMakeLists.txt;0;")
 add_test(HydroV0_2_0Test "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_2_0")
 set_tests_properties(HydroV0_2_0Test PROPERTIES  _CMAKE_TEST_BUILD_DEPENDS "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_2_0" _BACKTRACE_TRIPLES "/data/data/com.termux/files/home/Hydro-linux-/CMakeLists.txt;13;add_test;/data/data/com.termux/files/home/Hydro-linux-/CMakeLists.txt;0;")
+add_test(HydroV0_2_1Test "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_2_1")
+set_tests_properties(HydroV0_2_1Test PROPERTIES  _CMAKE_TEST_BUILD_DEPENDS "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_2_1" _BACKTRACE_TRIPLES "/data/data/com.termux/files/home/Hydro-linux-/CMakeLists.txt;13;add_test;/data/data/com.termux/files/home/Hydro-linux-/CMakeLists.txt;0;")
