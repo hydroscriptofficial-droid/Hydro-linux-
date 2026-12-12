@@ -1,10 +1,10 @@
-Start testing: Dec 12 20:39 +07
+Start testing: Dec 12 20:42 +07
 ----------------------------------------------------------
 1/1 Testing: HydroV010Test
 1/1 Test: HydroV010Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_0"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV010Test" start time: Dec 12 20:39 +07
+"HydroV010Test" start time: Dec 12 20:42 +07
 Output:
 ----------------------------------------------------------
 [PASS] Hydro Linux v0.1.0 Termux Verification Passed!
@@ -12,8 +12,8 @@ Output:
 Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV010Test" end time: Dec 12 20:39 +07
+"HydroV010Test" end time: Dec 12 20:42 +07
 "HydroV010Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 12 20:39 +07
+End testing: Dec 12 20:42 +07
