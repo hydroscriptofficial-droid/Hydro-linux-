@@ -1,3 +1,6 @@
 HydroV010Test 3 0.00668933
 HydroV011Test 1 0.0205085
+HydroV0_1_0Test 1 0.0226073
+HydroV0_1_1Test 1 0.0253292
+HydroV0_1_2Test 1 0.0214859
 ---

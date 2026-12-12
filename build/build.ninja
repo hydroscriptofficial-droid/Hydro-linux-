@@ -154,6 +154,45 @@ build test_v0_1_1: CXX_EXECUTABLE_LINKER__test_v0_1_1_RelWithDebInfo CMakeFiles/
   TARGET_PDB = test_v0_1_1.dbg
   TARGET_SUPPORT_DIR = CMakeFiles/test_v0_1_1.dir
 
+# =============================================================================
+# Object build statements for EXECUTABLE target test_v0_1_2
+
+
+#############################################
+# Order-only phony target for test_v0_1_2
+
+build cmake_object_order_depends_target_test_v0_1_2: phony || cmake_object_order_depends_target_hydro_core
+
+build CMakeFiles/test_v0_1_2.dir/tests/test_v0_1_2.cpp.o: CXX_COMPILER__test_v0_1_2_unscanned_RelWithDebInfo /data/data/com.termux/files/home/Hydro-linux-/tests/test_v0_1_2.cpp || cmake_object_order_depends_target_test_v0_1_2
+  CONFIG = RelWithDebInfo
+  DEP_FILE = CMakeFiles/test_v0_1_2.dir/tests/test_v0_1_2.cpp.o.d
+  FLAGS = -O2 -g -DNDEBUG -std=gnu++20
+  INCLUDES = -I/data/data/com.termux/files/home/Hydro-linux-/core/include
+  OBJECT_DIR = CMakeFiles/test_v0_1_2.dir
+  OBJECT_FILE_DIR = CMakeFiles/test_v0_1_2.dir/tests
+  TARGET_SUPPORT_DIR = CMakeFiles/test_v0_1_2.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_v0_1_2
+
+
+#############################################
+# Link the executable test_v0_1_2
+
+build test_v0_1_2: CXX_EXECUTABLE_LINKER__test_v0_1_2_RelWithDebInfo CMakeFiles/test_v0_1_2.dir/tests/test_v0_1_2.cpp.o | libhydro_core.a || libhydro_core.a
+  CONFIG = RelWithDebInfo
+  DEP_FILE = CMakeFiles/test_v0_1_2.dir/link.d
+  FLAGS = -O2 -g -DNDEBUG
+  LINK_FLAGS = -Xlinker --dependency-file=CMakeFiles/test_v0_1_2.dir/link.d
+  LINK_LIBRARIES = libhydro_core.a
+  OBJECT_DIR = CMakeFiles/test_v0_1_2.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = test_v0_1_2
+  TARGET_PDB = test_v0_1_2.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles/test_v0_1_2.dir
+
 
 #############################################
 # Utility command for test
@@ -191,21 +230,27 @@ build rebuild_cache: phony CMakeFiles/rebuild_cache.util
 
 
 #############################################
-# Build dependencies for test HydroV010Test
+# Build dependencies for test HydroV0_1_0Test
 
-build test_prep/HydroV010Test: phony test_v0_1_0
+build test_prep/HydroV0_1_0Test: phony test_v0_1_0
 
 
 #############################################
-# Build dependencies for test HydroV011Test
+# Build dependencies for test HydroV0_1_1Test
 
-build test_prep/HydroV011Test: phony test_v0_1_1
+build test_prep/HydroV0_1_1Test: phony test_v0_1_1
+
+
+#############################################
+# Build dependencies for test HydroV0_1_2Test
+
+build test_prep/HydroV0_1_2Test: phony test_v0_1_2
 
 
 #############################################
 # Build dependencies for all tests
 
-build test_prep/all: phony test_prep/HydroV010Test test_prep/HydroV011Test
+build test_prep/all: phony test_prep/HydroV0_1_0Test test_prep/HydroV0_1_1Test test_prep/HydroV0_1_2Test
 
 # =============================================================================
 # Target aliases.
@@ -220,7 +265,7 @@ build hydro_core: phony libhydro_core.a
 #############################################
 # Folder: /data/data/com.termux/files/home/Hydro-linux-/build
 
-build all: phony libhydro_core.a test_v0_1_0 test_v0_1_1
+build all: phony libhydro_core.a test_v0_1_0 test_v0_1_1 test_v0_1_2
 
 # =============================================================================
 # Built-in targets
