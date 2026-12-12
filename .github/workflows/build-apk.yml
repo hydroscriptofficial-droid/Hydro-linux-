@@ -34,22 +34,15 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Install Android Build-Tools 34
-        run: |
-          export ANDROID_HOME="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
-          SDKMANAGER=$(find "$ANDROID_HOME/cmdline-tools" -name "sdkmanager" | head -n 1)
-          yes | "$SDKMANAGER" --licenses > /dev/null || true
-          "$SDKMANAGER" "platforms;android-34" "build-tools;34.0.0"
-
       - name: Build & Sign Hydro Linux APK
         id: build_apk
         run: |
           export ANDROID_HOME="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          BUILD_TOOLS=$(ls -d "$ANDROID_HOME/build-tools/"* | sort -V | tail -n 1)
+          ANDROID_JAR=$(ls "$ANDROID_HOME/platforms/"*/android.jar | sort -V | tail -n 1)
+
           VERSION=$(grep -oP 'android:versionName="\K[^"]+' android/AndroidManifest.xml)
           echo "version=$VERSION" >> $GITHUB_OUTPUT
-
-          BUILD_TOOLS="$ANDROID_HOME/build-tools/34.0.0"
-          ANDROID_JAR="$ANDROID_HOME/platforms/android-34/android.jar"
 
           rm -rf out_apk release_assets && mkdir -p out_apk/gen out_apk/obj out_apk/dex release_assets
 
