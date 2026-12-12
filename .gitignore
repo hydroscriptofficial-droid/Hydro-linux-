@@ -1,0 +1,5 @@
+build/
+build_apk/
+out_apk/
+release_assets/
+*.apk

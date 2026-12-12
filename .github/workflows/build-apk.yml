@@ -23,6 +23,7 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y cmake ninja-build g++
+          rm -rf build
           cmake -B build -G Ninja
           cmake --build build
           ctest --test-dir build --output-on-failure
@@ -50,7 +51,7 @@ jobs:
           BUILD_TOOLS="$ANDROID_HOME/build-tools/34.0.0"
           ANDROID_JAR="$ANDROID_HOME/platforms/android-34/android.jar"
 
-          rm -rf out_apk && mkdir -p out_apk/gen out_apk/obj out_apk/dex release_assets
+          rm -rf out_apk release_assets && mkdir -p out_apk/gen out_apk/obj out_apk/dex release_assets
 
           "$BUILD_TOOLS/aapt2" link -o out_apk/unaligned.apk \
             --manifest android/AndroidManifest.xml \
@@ -87,6 +88,7 @@ jobs:
           path: ${{ steps.build_apk.outputs.apk_path }}
 
       - name: Publish APK to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/')
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
