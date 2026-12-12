@@ -1,6 +1,7 @@
 #pragma once
 #include <cstdint>
 #include <string>
+#include <vector>
 
 namespace hydro {
 
@@ -20,6 +21,7 @@ public:
     bool requestMemory(uint64_t bytes);
     void releaseMemory(uint64_t bytes);
     void setTargetFps(int fps);
+    bool validateDebArchiveHeader(const std::vector<uint8_t>& header) const;
     SystemMetrics getMetrics() const;
 
 private:

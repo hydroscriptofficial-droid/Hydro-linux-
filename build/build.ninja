@@ -427,6 +427,45 @@ build test_v0_1_8: CXX_EXECUTABLE_LINKER__test_v0_1_8_RelWithDebInfo CMakeFiles/
   TARGET_PDB = test_v0_1_8.dbg
   TARGET_SUPPORT_DIR = CMakeFiles/test_v0_1_8.dir
 
+# =============================================================================
+# Object build statements for EXECUTABLE target test_v0_2_0
+
+
+#############################################
+# Order-only phony target for test_v0_2_0
+
+build cmake_object_order_depends_target_test_v0_2_0: phony || cmake_object_order_depends_target_hydro_core
+
+build CMakeFiles/test_v0_2_0.dir/tests/test_v0_2_0.cpp.o: CXX_COMPILER__test_v0_2_0_unscanned_RelWithDebInfo /data/data/com.termux/files/home/Hydro-linux-/tests/test_v0_2_0.cpp || cmake_object_order_depends_target_test_v0_2_0
+  CONFIG = RelWithDebInfo
+  DEP_FILE = CMakeFiles/test_v0_2_0.dir/tests/test_v0_2_0.cpp.o.d
+  FLAGS = -O2 -g -DNDEBUG -std=gnu++20
+  INCLUDES = -I/data/data/com.termux/files/home/Hydro-linux-/core/include
+  OBJECT_DIR = CMakeFiles/test_v0_2_0.dir
+  OBJECT_FILE_DIR = CMakeFiles/test_v0_2_0.dir/tests
+  TARGET_SUPPORT_DIR = CMakeFiles/test_v0_2_0.dir
+
+
+# =============================================================================
+# Link build statements for EXECUTABLE target test_v0_2_0
+
+
+#############################################
+# Link the executable test_v0_2_0
+
+build test_v0_2_0: CXX_EXECUTABLE_LINKER__test_v0_2_0_RelWithDebInfo CMakeFiles/test_v0_2_0.dir/tests/test_v0_2_0.cpp.o | libhydro_core.a || libhydro_core.a
+  CONFIG = RelWithDebInfo
+  DEP_FILE = CMakeFiles/test_v0_2_0.dir/link.d
+  FLAGS = -O2 -g -DNDEBUG
+  LINK_FLAGS = -Xlinker --dependency-file=CMakeFiles/test_v0_2_0.dir/link.d
+  LINK_LIBRARIES = libhydro_core.a
+  OBJECT_DIR = CMakeFiles/test_v0_2_0.dir
+  POST_BUILD = :
+  PRE_LINK = :
+  TARGET_FILE = test_v0_2_0
+  TARGET_PDB = test_v0_2_0.dbg
+  TARGET_SUPPORT_DIR = CMakeFiles/test_v0_2_0.dir
+
 
 #############################################
 # Utility command for test
@@ -518,9 +557,15 @@ build test_prep/HydroV0_1_8Test: phony test_v0_1_8
 
 
 #############################################
+# Build dependencies for test HydroV0_2_0Test
+
+build test_prep/HydroV0_2_0Test: phony test_v0_2_0
+
+
+#############################################
 # Build dependencies for all tests
 
-build test_prep/all: phony test_prep/HydroV0_1_0Test test_prep/HydroV0_1_1Test test_prep/HydroV0_1_2Test test_prep/HydroV0_1_3Test test_prep/HydroV0_1_4Test test_prep/HydroV0_1_5Test test_prep/HydroV0_1_6Test test_prep/HydroV0_1_7Test test_prep/HydroV0_1_8Test
+build test_prep/all: phony test_prep/HydroV0_1_0Test test_prep/HydroV0_1_1Test test_prep/HydroV0_1_2Test test_prep/HydroV0_1_3Test test_prep/HydroV0_1_4Test test_prep/HydroV0_1_5Test test_prep/HydroV0_1_6Test test_prep/HydroV0_1_7Test test_prep/HydroV0_1_8Test test_prep/HydroV0_2_0Test
 
 # =============================================================================
 # Target aliases.
@@ -535,7 +580,7 @@ build hydro_core: phony libhydro_core.a
 #############################################
 # Folder: /data/data/com.termux/files/home/Hydro-linux-/build
 
-build all: phony libhydro_core.a test_v0_1_0 test_v0_1_1 test_v0_1_2 test_v0_1_3 test_v0_1_4 test_v0_1_5 test_v0_1_6 test_v0_1_7 test_v0_1_8
+build all: phony libhydro_core.a test_v0_1_0 test_v0_1_1 test_v0_1_2 test_v0_1_3 test_v0_1_4 test_v0_1_5 test_v0_1_6 test_v0_1_7 test_v0_1_8 test_v0_2_0
 
 # =============================================================================
 # Built-in targets
