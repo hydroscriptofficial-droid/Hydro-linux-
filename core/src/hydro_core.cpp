@@ -10,6 +10,6 @@ void HydroEngine::releaseMemory(uint64_t bytes) {
 }
 void HydroEngine::setTargetFps(int fps) { if (fps >= 15 && fps <= 120) target_fps_ = fps; }
 SystemMetrics HydroEngine::getMetrics() const {
-    return SystemMetrics{used_bytes_, MAX_RAM_BYTES, target_fps_, "0.1.7", "DEB Package Picker Ready"};
+    return SystemMetrics{used_bytes_, MAX_RAM_BYTES, target_fps_, "0.1.8", "Hydro Linux v0.1.8 Documented Release"};
 }
 }
