@@ -1,0 +1,101 @@
+name: Build Hydro Linux APK
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Run C++ Core Verification (CTest)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y cmake ninja-build g++
+          cmake -B build -G Ninja
+          cmake --build build
+          ctest --test-dir build --output-on-failure
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android Build-Tools 34
+        run: |
+          yes | sdkmanager --licenses > /dev/null
+          sdkmanager "platforms;android-34" "build-tools;34.0.0"
+
+      - name: Build & Sign Hydro Linux APK
+        id: build_apk
+        run: |
+          VERSION=$(grep -oP 'android:versionName="\K[^"]+' android/AndroidManifest.xml)
+          echo "version=$VERSION" >> $GITHUB_OUTPUT
+
+          BUILD_TOOLS="$ANDROID_HOME/build-tools/34.0.0"
+          ANDROID_JAR="$ANDROID_HOME/platforms/android-34/android.jar"
+
+          rm -rf out_apk && mkdir -p out_apk/gen out_apk/obj out_apk/dex release_assets
+
+          "$BUILD_TOOLS/aapt2" link -o out_apk/unaligned.apk \
+            --manifest android/AndroidManifest.xml \
+            -I "$ANDROID_JAR" \
+            --java out_apk/gen
+
+          javac -source 1.8 -target 1.8 \
+            -bootclasspath "$ANDROID_JAR" \
+            -d out_apk/obj \
+            $(find android/src out_apk/gen -name "*.java")
+
+          "$BUILD_TOOLS/d8" --release --lib "$ANDROID_JAR" \
+            --output out_apk/dex $(find out_apk/obj -name "*.class")
+
+          cp out_apk/unaligned.apk out_apk/unsigned.apk
+          (cd out_apk/dex && zip -u ../unsigned.apk classes.dex >/dev/null)
+
+          keytool -genkey -v -keystore out_apk/release.keystore \
+            -storepass android -alias hydrokey -keypass android \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -dname "CN=HydroLinux,O=Hydro,C=TH"
+
+          APK_PATH="release_assets/HydroLinux-v${VERSION}.apk"
+          "$BUILD_TOOLS/apksigner" sign --ks out_apk/release.keystore \
+            --ks-pass pass:android --key-pass pass:android \
+            --out "$APK_PATH" out_apk/unsigned.apk
+
+          echo "apk_path=$APK_PATH" >> $GITHUB_OUTPUT
+
+      - name: Upload APK to Workflow Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: HydroLinux-v${{ steps.build_apk.outputs.version }}-apk
+          path: ${{ steps.build_apk.outputs.apk_path }}
+
+      - name: Publish APK to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          VER="${{ steps.build_apk.outputs.version }}"
+          APK="${{ steps.build_apk.outputs.apk_path }}"
+          if gh release view "v${VER}" >/dev/null 2>&1; then
+            gh release upload "v${VER}" "$APK" --clobber
+          else
+            gh release create "v${VER}" "$APK" \
+              --title "Hydro Linux v${VER}" \
+              --notes "Automated APK build from GitHub Actions (CTest verified)."
+          fi

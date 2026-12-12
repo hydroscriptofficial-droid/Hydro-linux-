@@ -1,18 +1,18 @@
-Start testing: Dec 12 21:00 +07
+Start testing: Dec 12 21:11 +07
 ----------------------------------------------------------
 1/10 Testing: HydroV0_1_0Test
 1/10 Test: HydroV0_1_0Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_0"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_0Test" start time: Dec 12 21:00 +07
+"HydroV0_1_0Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] Hydro Linux v0.1.0 Termux Verification Passed!
 <end of output>
-Test time =   0.03 sec
+Test time =   0.05 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_0Test" end time: Dec 12 21:00 +07
+"HydroV0_1_0Test" end time: Dec 12 21:11 +07
 "HydroV0_1_0Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -20,15 +20,15 @@ Test Passed.
 2/10 Test: HydroV0_1_1Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_1"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_1Test" start time: Dec 12 21:00 +07
+"HydroV0_1_1Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] Hydro Linux v0.1.1 UI & Memory Guard Verification Passed!
 <end of output>
-Test time =   0.03 sec
+Test time =   0.05 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_1Test" end time: Dec 12 21:00 +07
+"HydroV0_1_1Test" end time: Dec 12 21:11 +07
 "HydroV0_1_1Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -36,15 +36,15 @@ Test Passed.
 3/10 Test: HydroV0_1_2Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_2"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_2Test" start time: Dec 12 21:00 +07
+"HydroV0_1_2Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] v0.1.2 40 FPS verified!
 <end of output>
-Test time =   0.02 sec
+Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_2Test" end time: Dec 12 21:00 +07
+"HydroV0_1_2Test" end time: Dec 12 21:11 +07
 "HydroV0_1_2Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -52,15 +52,15 @@ Test Passed.
 4/10 Test: HydroV0_1_3Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_3"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_3Test" start time: Dec 12 21:00 +07
+"HydroV0_1_3Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] v0.1.3 App Buttons & Mock Windows verified!
 <end of output>
-Test time =   0.02 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_3Test" end time: Dec 12 21:00 +07
+"HydroV0_1_3Test" end time: Dec 12 21:11 +07
 "HydroV0_1_3Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -68,7 +68,7 @@ Test Passed.
 5/10 Test: HydroV0_1_4Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_4"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_4Test" start time: Dec 12 21:00 +07
+"HydroV0_1_4Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] v0.1.4 CPU & GPU Telemetry verified!
@@ -76,7 +76,7 @@ Output:
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_4Test" end time: Dec 12 21:00 +07
+"HydroV0_1_4Test" end time: Dec 12 21:11 +07
 "HydroV0_1_4Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -84,7 +84,7 @@ Test Passed.
 6/10 Test: HydroV0_1_5Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_5"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_5Test" start time: Dec 12 21:00 +07
+"HydroV0_1_5Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] v0.1.5 Settings Panel verified!
@@ -92,7 +92,7 @@ Output:
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_5Test" end time: Dec 12 21:00 +07
+"HydroV0_1_5Test" end time: Dec 12 21:11 +07
 "HydroV0_1_5Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -100,7 +100,7 @@ Test Passed.
 7/10 Test: HydroV0_1_6Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_6"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_6Test" start time: Dec 12 21:00 +07
+"HydroV0_1_6Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] v0.1.6 Locked 30 FPS + Smooth Motion Interpolation verified!
@@ -108,7 +108,7 @@ Output:
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_6Test" end time: Dec 12 21:00 +07
+"HydroV0_1_6Test" end time: Dec 12 21:11 +07
 "HydroV0_1_6Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -116,7 +116,7 @@ Test Passed.
 8/10 Test: HydroV0_1_7Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_7"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_7Test" start time: Dec 12 21:00 +07
+"HydroV0_1_7Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] v0.1.7 .deb Archive Magic Header & Picker verified!
@@ -124,7 +124,7 @@ Output:
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_7Test" end time: Dec 12 21:00 +07
+"HydroV0_1_7Test" end time: Dec 12 21:11 +07
 "HydroV0_1_7Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -132,15 +132,15 @@ Test Passed.
 9/10 Test: HydroV0_1_8Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_1_8"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_1_8Test" start time: Dec 12 21:00 +07
+"HydroV0_1_8Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] v0.1.8 Documentation & Full Test Suite verified!
 <end of output>
-Test time =   0.02 sec
+Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_1_8Test" end time: Dec 12 21:00 +07
+"HydroV0_1_8Test" end time: Dec 12 21:11 +07
 "HydroV0_1_8Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -148,7 +148,7 @@ Test Passed.
 10/10 Test: HydroV0_2_0Test
 Command: "/data/data/com.termux/files/home/Hydro-linux-/build/test_v0_2_0"
 Directory: /data/data/com.termux/files/home/Hydro-linux-/build
-"HydroV0_2_0Test" start time: Dec 12 21:00 +07
+"HydroV0_2_0Test" start time: Dec 12 21:11 +07
 Output:
 ----------------------------------------------------------
 [PASS] Hydro Linux v0.2.0 Terminal & DEB Unpacker Core Verified!
@@ -156,8 +156,8 @@ Output:
 Test time =   0.03 sec
 ----------------------------------------------------------
 Test Passed.
-"HydroV0_2_0Test" end time: Dec 12 21:00 +07
+"HydroV0_2_0Test" end time: Dec 12 21:11 +07
 "HydroV0_2_0Test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 12 21:00 +07
+End testing: Dec 12 21:11 +07
